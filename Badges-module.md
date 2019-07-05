@@ -1,0 +1,1 @@
+Advanced statistics for each member, including alternatives to count raids joined and raid party created.
