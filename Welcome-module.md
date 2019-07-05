@@ -1,4 +1,3 @@
-# Welcome module 
 _Status: Planned_
 
 The Welcome module main component is the ``#welcome-channel`` which is used to provides step-by-step instructions for new members setting their pokenav profile.
